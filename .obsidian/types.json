@@ -1,0 +1,13 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "Obsidian": "checkbox",
+    "日期": "date",
+    "时间": "date",
+    "数字": "number",
+    "列表": "multitext",
+    "difficulty": "number"
+  }
+}
