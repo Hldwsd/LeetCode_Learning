@@ -37,19 +37,42 @@ alias 11='ls -al'
 Gi工作目录下对于文件的修改(增加、删除、更新)会存在几个状态
 这些修改的状态会随着我们执行Git的命令而发生变化。
 ![[Git.png]]
-本章节主要讲解如何使用命令来控制这些状态之间的转换:
-1. `git add .`
-	`.` 所有工作区文件到暂存区
-	工作区-->暂存区
-	
-2. `git commit -m '注释'`
-	暂存区-->本地仓库
-	
-3. `git status`
-	查看修改的状态(status)
-	
-4. `git log`
-	查看提交信息
+本章节主要讲解如何使用命令来控制这些状态之间的转换：
+
+| 命令                 | 描述          |
+| ------------------ | ----------- |
+| git add .          | 所有工作区文件到暂存区 |
+| git commit -m '注释' | 所有暂存区文件到仓库  |
+| git status         | 查看修改的状态     |
+| git log            | 查看提交信息      |
+
+### 提交记录
+- 作用：查看提交记录
+```Shell
+git log [option]
+```
+
+| options        |        描述        |
+| :------------- | :--------------: |
+| all            |      显示所有分支      |
+| graph          |     以图的形式显示      |
+| pretty=oneline |    将提交信息显示为一行    |
+| abbrev-commit  | 使得输出的commitld更简短 |
+
+### 版本切换
+- 作用：切换版本
+```Shell
+git reset --hard commitID
+```
+
+commitID：可以使用`git log`查看
+
+### 操作列表
+- 作用：查看操作列表，可找到删除的提交记录
+ ```Shell
+git reflog
+ ```
+
 
 
 
@@ -69,4 +92,27 @@ git config -- global core.quotepath false I
 ```Shell
 export LANG="zh_CN.UTF-8"
 export LC_ALL="zh_CN.UTF-8"
+```
+
+## 忽略文件
+创建忽略列表 .gitignore
+```Shell
+touch .gitignore
+```
+
+添加文件至忽略列表
+
+```Shell
+# 不要 .a 后缀文件
+*.a
+# 仍添加lib.a,即使忽略了 .a 后缀
+!lib.a
+# 仅忽略当前目录中的TODO文件，不忽略subdir/TODO
+/TODO
+# 忽略 build/ 目录中的所有文件
+build/
+# 只忽略doc/ 目录下.txt,但不忽略 doc/文件夹/ 下的 .txt
+doc/ *.txt
+# 忽略 doc/ 下所有 .pdf
+doc/ ** / *.pdf
 ```
