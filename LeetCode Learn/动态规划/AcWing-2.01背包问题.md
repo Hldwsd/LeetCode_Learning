@@ -3,7 +3,7 @@ aliases:
   - AcWing-2
 tags:
   - 动态规划
-  - 背包定义
+  - 背包问题
 difficulty: 1
 日期: 2026-11-30
 ---
@@ -36,7 +36,8 @@ difficulty: 1
 
 ## 示例
 
-**输入：**
+#### 输入样例
+
 ```
 4 5
 1 2
@@ -45,7 +46,8 @@ difficulty: 1
 4 5
 ```
 
-**输出：**
+#### 输出样例：
+
 ```
 8
 ```
@@ -56,6 +58,7 @@ difficulty: 1
 ## 题解
 ### 朴素递归:
 	直接提交会超时、超递归
+
 ```Python
 from functools import cache  
   
@@ -70,14 +73,16 @@ for _ in range(n):
     item_v.append(int(item[0]))  
     item_w.append(int(item[1]))  
   
-@cache  
+@cache
+# 前i个 -> 索引:0~i-1
 def f(i, rest_v):   # 在前i个物品中 背包剩余rest_v 时 的最大价值  
     # base case 前0个物品 无价值  
     if i == 0:  
         return 0  
     # 判断是否可以选当前的物品, 注意: 当前物品索引为i-1  
     if rest_v - item_v[i - 1] >= 0:  
-        # 选  
+        # 选
+        # 注: 两位 i-1 含义不同; 1:前i-1个物品中...; 2:当前物品的索引
         a = f(i - 1, rest_v - item_v[i - 1]) + item_w[i - 1]  
         # 不选  
         b = f(i - 1, rest_v)  
