@@ -161,7 +161,7 @@ for i in range(1, n + 1):
 print(dp[n][v])
 ```
 
-### 滑动数组:
+### 滚动数组:
 
 ```Python
 bag = input().split()  

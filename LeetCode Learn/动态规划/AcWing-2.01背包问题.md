@@ -100,7 +100,7 @@ print(f(n, v))
 bag = input().split()  
 n = int(bag[0])  
 v = int(bag[1])  
-  
+
 item_v = []     # 物品体积  
 item_w = []     # 物品价值  
 for _ in range(n):  
@@ -125,7 +125,7 @@ for i in range(1,n+1):
 print(dp[n][v])
 ```
 
-### 滑动数组:
+### 滚动数组:
 
 ```Python
 bag = input().split()  

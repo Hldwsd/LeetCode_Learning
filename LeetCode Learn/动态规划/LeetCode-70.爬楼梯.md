@@ -40,34 +40,7 @@ class Solution:
 
 # 代码
 ## 题解
-**dp动态规划：**
-	状态转移方程 (递推公式)：f(x) = f(x-1) + f(x-2)
-```Python  
-class Solution:  
-    def climbStairs(self, n: int) -> int:  
-        dp = [0] * (n + 1)  
-        dp[0] = 1  
-        dp[1] = 1  
-        for i in range(2, n + 1):  
-            dp[i] = dp[i - 1] + dp[i - 2]  
-        return dp[-1]
-```
-
-### 优化
-**滚动数组:**
-	使用3个变量
-```Python
-class Solution:  
-    def climbStairs(self, n: int) -> int:  
-        a = 1  
-        b = 1  
-        for i in range(n-1):  
-            c = a + b  
-            a, b = b, c  
-        return 1 if n==1 else c
-```
-
-## 题解二
+### 朴素递归:
 记忆化搜索
 	使用Python库: 缓存装饰器
 ```Python
@@ -80,4 +53,31 @@ class Solution:
                 return 1  
             return f(x-1) + f(x-2)  
         return f(n)
+```
+
+### dp动态规划:
+	目标型定义：
+	状态转移方程 (递推公式)：f(x) = f(x-1) + f(x-2)
+```Python  
+class Solution:  
+    def climbStairs(self, n: int) -> int:  
+        dp = [0] * (n + 1)  
+        dp[0] = 1  
+        dp[1] = 1  
+        for i in range(2, n + 1):  
+            dp[i] = dp[i - 1] + dp[i - 2]  
+        return dp[-1]
+```
+
+### 滚动数组:
+	使用3个变量
+```Python
+class Solution:  
+    def climbStairs(self, n: int) -> int:  
+        a = 1  
+        b = 1  
+        for i in range(n-1):  
+            c = a + b  
+            a, b = b, c  
+        return 1 if n==1 else c
 ```
