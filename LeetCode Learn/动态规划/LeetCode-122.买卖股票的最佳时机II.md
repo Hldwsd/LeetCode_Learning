@@ -1,8 +1,9 @@
 ---
 aliases: LeetCode-122
 tags:
+  - 动态规划
 difficulty: 2
-日期:
+日期: 2026-12-03
 ---
 # 题目
 ## 描述
