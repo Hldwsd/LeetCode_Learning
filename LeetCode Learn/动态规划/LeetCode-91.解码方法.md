@@ -89,12 +89,12 @@ class Solution:
         return f(len(s) - 1)
 ```
 
-###  递推公式
+###  递推公式:
 ```Math
 f(x) = (f(i-1) if s[i]!="0" else 0) + (f(i-2) if s[i-1:i+1] in VALID else 0)
 ```
 
-### dp动态规划
+### dp动态规划:
 简化：
 ```Python
 class Solution:  

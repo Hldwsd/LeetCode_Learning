@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "7e22eb752a090bf3",
+        "id": "ad7a55fcd4d76c8c",
         "type": "tabs",
         "children": [
           {
-            "id": "ff7c44f4ce05016e",
+            "id": "c5d7124488b3af2a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "LeetCode Learn/动态规划/LeetCode-309.买卖股票的最佳时机含冷冻期.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "LeetCode-309.买卖股票的最佳时机含冷冻期"
+            }
+          },
+          {
+            "id": "430d16b362847d9c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LeetCode Learn/动态规划/LeetCode-516.最长回文子序列.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LeetCode-516.最长回文子序列"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -198,45 +213,46 @@
       "china-speedup:插件加速商店": false
     }
   },
-  "active": "ff7c44f4ce05016e",
+  "active": "430d16b362847d9c",
   "lastOpenFiles": [
-    "LeetCode Learn/动态规划/LeetCode-62.不同路径.md",
-    "README.md",
-    "新建 文本文档.txt",
-    "LeetCode Learn/动态规划/LeetCode-53.最大子数组和.md",
+    "LeetCode Learn/动态规划/LeetCode-309.买卖股票的最佳时机含冷冻期.md",
+    "LeetCode Learn/动态规划/LeetCode-516.最长回文子序列.md",
+    "LeetCode Learn/动态规划/LeetCode-518.零钱兑换 II.md",
+    "LeetCode Learn/动态规划/LeetCode-416.分割等和子集.md",
+    "LeetCode Learn/动态规划/LeetCode-377.组合总和 Ⅳ.md",
+    "LeetCode Learn/动态规划/LeetCode-300.最长递增子序列.md",
+    "LeetCode Learn/动态规划/AcWing-2.01背包问题.md",
     "LeetCode Learn/动态规划/AcWing-3.完全背包问题.md",
+    "LeetCode Learn/动态规划/LeetCode-53.最大子数组和.md",
+    "LeetCode Learn/动态规划/LeetCode-62.不同路径.md",
     "LeetCode Learn/动态规划/LeetCode-70.爬楼梯.md",
     "LeetCode Learn/动态规划/LeetCode-72.编辑距离.md",
+    "LeetCode Learn/动态规划/LeetCode-91.解码方法.md",
     "LeetCode Learn/动态规划/LeetCode-122.买卖股票的最佳时机II.md",
     "LeetCode Learn/动态规划/LeetCode-198.打家劫舍.md",
-    "LeetCode Learn/动态规划/LeetCode-377.组合总和 Ⅳ.md",
     "LeetCode Learn/动态规划/LeetCode-322.零钱兑换.md",
-    "LeetCode Learn/动态规划/LeetCode-91.解码方法.md",
     "LeetCode Learn/动态规划/LeetCode-337.打家劫舍 III.md",
-    "LeetCode Learn/动态规划/LeetCode-300.最长递增子序列.md",
-    "LeetCode Learn/动态规划/LeetCode-518.零钱兑换 II.md",
-    "LeetCode Learn/动态规划/AcWing-2.01背包问题.md",
-    "LeetCode Learn/动态规划/LeetCode-416.分割等和子集.md",
     "LeetCode Learn/动态规划/LeetCode-746.使用最小花费爬楼梯.md",
     "LeetCode Learn/动态规划/LeetCode-1143.最长公共子序列.md",
+    "LeetCode Learn/素材/未命名.md",
+    "LeetCode-素材/未命名.css",
+    "Learning/素材 1/Git.png",
+    "Learning/素材 1/download.webp",
+    "LeetCode-素材",
+    "README.md",
+    "新建 文本文档.txt",
     "Learning/Git.md",
     "LeetCode Learn/README.md",
-    "Learning/素材/Git.png",
     "LeetCode Learn/回溯/LeetCode-79.单词搜索.md",
     "LeetCode Learn/回溯/LeetCode-77.组合.md",
     "LeetCode Learn/回溯/LeetCode-39.组合总和.md",
-    "LeetCode Learn/回溯/LeetCode-40.组合总和II.md",
-    "LeetCode Learn/回溯/LeetCode-46.全排列.md",
-    "Learning/素材/download.webp",
     "LeetCode Learn/动态规划",
     "LeetCode Learn/图论搜索",
-    "Learning/素材",
+    "Learning/素材 1",
     "LeetCode Learn/回溯",
     "未命名.canvas",
     "Python Learn/二叉树/未命名.base",
     "LeetCode Learn/二叉树",
-    "LeetCode Learn/栈",
-    "LeetCode Learn/链表",
-    "LeetCode Learn/数组"
+    "LeetCode Learn/栈"
   ]
 }

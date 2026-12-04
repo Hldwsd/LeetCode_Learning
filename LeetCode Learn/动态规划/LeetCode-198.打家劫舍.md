@@ -57,7 +57,7 @@ class Solution:
         return f(0)
 ```
 
-### 二、写出递推公式:
+### 二、写出 递推公式:
 根据递归:
 ```Python
 steal = f(i + 2) + nums[i]  

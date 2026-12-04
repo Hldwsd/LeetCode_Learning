@@ -65,12 +65,12 @@ class Solution:
         return f(len(cost))
 ```
 
-### 递推公式
+### 递推公式:
 ```Math
 f(x) = min( f(x-1) + cost[x-1], f(x-2) + cost[x - 2] )
 ```
 
-### dp动态规划
+### dp动态规划:
 ```Python
 class Solution:  
     def minCostClimbingStairs(self, cost: list[int]) -> int:  

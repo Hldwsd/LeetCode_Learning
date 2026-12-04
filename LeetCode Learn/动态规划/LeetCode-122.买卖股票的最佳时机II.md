@@ -2,6 +2,7 @@
 aliases: LeetCode-122
 tags:
   - 动态规划
+  - 状态机DP
 difficulty: 2
 日期: 2026-12-03
 ---
@@ -43,9 +44,17 @@ class Solution:
 # 代码
 ## 题解
 ### 朴素递归:
+**状态机DP:**
+	后面情况受当前情况影响 (后续情况受制于前面状态: 是否持有股票) 
+    加一个条件表示当前状态: 增加 `f()` 维度: `hoding` 表示是否持有股票
 
-状态机DP:
-    增加 `f()` 维度: `hoding` 表示是否持有股票
+```mermaid
+flowchart LR
+    A[有股票] -->|卖| B[没股票]
+    B[没股票] -->|买| A[有股票]
+    A[有股票] -->|保持| A[有股票]
+    B[没股票] -->|保持| B[没股票]
+```
 
 ```Python
 from functools import cache

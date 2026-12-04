@@ -2,5 +2,6 @@
   "accentColor": "",
   "cssTheme": "",
   "nativeMenus": false,
-  "showRibbon": true
+  "showRibbon": true,
+  "theme": "system"
 }
