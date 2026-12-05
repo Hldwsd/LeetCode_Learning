@@ -3,6 +3,7 @@ aliases: LeetCode-122
 tags:
   - 动态规划
   - 状态机DP
+  - 贪心算法
 difficulty: 2
 日期: 2026-12-03
 ---
@@ -10,7 +11,7 @@ difficulty: 2
 ## 描述
 [LeetCode-122.买卖股票的最佳时机II](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/)
 
-给你一个整数数组 prices ，其中 prices[i] 表示某支股票第 i 天的价格。
+给你一个整数数组 `prices` ，其中 `prices[i]` 表示某支股票第 i 天的价格。
 
 在每一天，你可以决定是否购买和/或出售股票。你在任何时候 最多 只能持有 一股 股票。然而，你可以在 同一天 多次买卖该股票，但要确保你持有的股票不超过一股。
 
@@ -42,7 +43,8 @@ class Solution:
 ```
 
 # 代码
-## 题解
+## 题解一
+**动态规划**
 ### 朴素递归:
 **状态机DP:**
 	后面情况受当前情况影响 (后续情况受制于前面状态: 是否持有股票) 
@@ -120,4 +122,29 @@ class Solution:
             c = pre_dp[0]                 # 保持
             dp[0] =  max(b, c)
         return dp[0]
+```
+
+## 题解二
+**贪心算法**
+	每步只选择当前最优的情况：**低买高卖**
+
+```mermaid
+xychart
+    title "每日股票价格"
+    x-axis "天数" [1, 2, 3, 4, 5, 6]
+    y-axis "价格" 0 --> 10
+    line [7, 1, 5, 3, 6, 4]
+```
+
+只考虑近两天的股票价格，若涨则买，若跌则卖
+	与 “只考虑 最高点、最低点买卖“ 相同——只要把握上涨的机会就是全局最优，若连续上涨可把中间的买卖当成中间值
+```Python
+class Solution:  
+    def maxProfit(self, prices: list[int]) -> int:  
+        # 今天与昨天比较 i为今天 i-1为昨天  
+        res = 0  
+        for i in range(1,len(prices)):  # 今天从1开始 昨天为0  
+            if prices[i] > prices[i-1]:  
+                res += prices[i]-prices[i-1]  
+        return res
 ```
