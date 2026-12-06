@@ -58,10 +58,11 @@ class Solution:
             for i in range(start_index, len(candidates)):  
                 if candidates[i] + cur_sum > target:  
                     return
+                # 如果当前元素不是本层第一个元素，并且它和前一个元素值相同，那么跳过它
                 # 选的数字要大于等于上一轮的基准, 并且 前轮 后轮 值要不同
                 if i > start_index and candidates[i] == candidates[i - 1]:  
-                    continue  
-                path.append(candidates[i])  
+                    continue
+                path.append(candidates[i])
                 backtrack(candidates[i] + cur_sum, i + 1)  
                 path.pop()  
         backtrack(0, 0)  
@@ -76,4 +77,11 @@ class Solution:
 	2. 解决：
 		每轮 `for` 从 *前轮数字* 继续，防止相同元素选中进入该 `if` 被 `continue`
 		`[1,2a,2b]`
+	
+		例：`[1,2a,2b,2c,5] 5`
+		每层第一个如果与前一个数相同可取，除了每层第一个其余都不可
+		`[1,2a,2b] 可(此层第一个)`
+		`[1,2a,2b,2c,5] 超(此层第一个)`
+		`[1,2a,2c] 不可(此层第二个)`
+		`[1,2a,5] 超`
 	
