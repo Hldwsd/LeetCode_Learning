@@ -4,7 +4,7 @@ aliases:
 tags:
   - 二叉树
   - 树
-  - 广度优先搜索
+  - BFS最短路径
 difficulty: 2
 日期: 2026-11-15
 ---

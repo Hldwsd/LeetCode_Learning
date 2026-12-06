@@ -3,7 +3,7 @@ aliases:
   - LeetCode-1091
 tags:
   - 图论搜索
-  - 广度优先搜索
+  - BFS最短路径
 difficulty: 2
 日期: 2026-11-23
 ---
