@@ -46,7 +46,7 @@ class Solution:
 class Solution:  
     def calculate(self, s: str) -> int:  
         stack=[]  
-        num=0  
+        num=0
         pre_sign="+"  
         s = s.replace(" ","")  
         for i in range(len(s)):  
