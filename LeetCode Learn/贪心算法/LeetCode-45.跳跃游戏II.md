@@ -2,8 +2,8 @@
 aliases:
   - LeetCode-45
 tags:
-  - 动态规划
   - BFS最短路径
+  - 贪心算法
 difficulty: 2
 日期: 2026-12-06
 ---
