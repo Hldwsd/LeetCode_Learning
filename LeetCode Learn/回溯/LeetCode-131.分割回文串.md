@@ -37,6 +37,15 @@ class Solution:
 	第二层：           `[a]        [aa]       [aab]X`
 	第三层：    `[a,a] [a,ab]X  [aa,b]V`
 	第四层：  `[a,a,b]V`
+
+```mermaid
+flowchart TD
+	A["[ ]"] --> B["[a]"]
+	A["[ ]"] --> C["[aa]"]
+	A["[ ]"] --> C["[aa]"]
+
+```
+
 ```Python
 class Solution:  
     def partition(self, s: str) -> list[list[str]]:  
@@ -57,7 +66,7 @@ class Solution:
             for i in range(start_index, len(s)):
 	            # 是回文 则添加进列表
                 if is_palindrome(start_index, i):  
-                    path.append(s[start_index : i + 1])  
+                    path.append(s[start_index : i + 1])
                     backtrack(i + 1)  
                     path.pop()  
         backtrack(0)  

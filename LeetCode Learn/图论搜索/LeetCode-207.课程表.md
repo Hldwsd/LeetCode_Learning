@@ -45,32 +45,34 @@ from collections import deque
   
 class Solution:  
     def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:  
-        indegree = [0 for _ in range(numCourses)]  
-        graph = [[] for _ in range(numCourses)]  
-  
-        # a -> b  
+        indegree = [0 for _ in range(numCourses)]
+        graph = [[] for _ in range(numCourses)]
+		
+        # a -> b
         for b, a in prerequisites:  
             graph[a].append(b)  
-            indegree[b] += 1  
+            indegree[b] += 1
 		
-        queue = deque()  
-        for i in range(numCourses):  
-            if indegree[i] == 0:  
-                queue.append(i)  
+        queue = deque()
+        for i in range(numCourses):
+            if indegree[i] == 0:
+                queue.append(i)
   
         while queue:  
             cur_class = queue.popleft()  
             for after in graph[cur_class]:  
-                indegree[after] -= 1  
+                indegree[after] -= 1
                 if indegree[after] == 0:  
                     queue.append(after)  
-  
-        for item in indegree:  
-            if item != 0:  
-                return False  
+			
+        for item in indegree:
+            if item != 0:
+                return False
         return True
 ```
 
-
-1. 入度表 indegree ：按序列存入——指向该序列 **节点个数** (被指向的个数)
-2. 邻接表 graph ：按序列存入——该序列所指向 **节点的序列**
+1. 前置条件：
+	1. 入度表 indegree ：按序列存入——指向该序列 **节点个数** (被指向的个数)
+	2. 邻接表 graph ：按序列存入——该序列所指向 **节点的序列**
+2. 遍历 `prerequisites` 存入 `indegree graph` ，转化成图
+3. 遍历 `indegree` 开始拆节点 `(a ->)`，若没有 环 则可以拆到 `0`
