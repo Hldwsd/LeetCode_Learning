@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "9cab5b813f035757",
+        "id": "2cce86f558f61ffd",
         "type": "tabs",
         "children": [
           {
-            "id": "34cedefc4fc07e13",
+            "id": "fc1010f9046b6097",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LeetCode Learn/贪心算法/LeetCode-45.跳跃游戏II.md",
+                "file": "LeetCode Learn/贪心算法/LeetCode-435.无重叠区间.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LeetCode-45.跳跃游戏II"
+              "title": "LeetCode-435.无重叠区间"
             }
           }
         ]
@@ -198,9 +198,10 @@
       "china-speedup:插件加速商店": false
     }
   },
-  "active": "34cedefc4fc07e13",
+  "active": "fc1010f9046b6097",
   "lastOpenFiles": [
     "LeetCode Learn/贪心算法/LeetCode-122.买卖股票的最佳时机II.md",
+    "LeetCode Learn/贪心算法/LeetCode-435.无重叠区间.md",
     "LeetCode Learn/贪心算法/LeetCode-55.跳跃游戏.md",
     "LeetCode Learn/贪心算法/LeetCode-45.跳跃游戏II.md",
     "LeetCode Learn/数组/LeetCode-26.删除有序数组中的重复项.md",
@@ -225,7 +226,6 @@
     "LeetCode Learn/动态规划/LeetCode-322.零钱兑换.md",
     "LeetCode Learn/链表/LeetCode-142.环形链表II.md",
     "LeetCode Learn/栈/LeetCode-155.最小栈.md",
-    "LeetCode Learn/数组/LeetCode-209.长度最小的子数组.md",
     "LeetCode Learn/贪心算法",
     "LeetCode-素材/未命名.css",
     "Learning/素材 1/Git.png",
