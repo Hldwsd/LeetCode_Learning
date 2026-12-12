@@ -84,7 +84,7 @@ class Solution:
                     i_length = dp[j] + 1  
                     max_length = max(i_length, max_length)  
                 dp[i] = max_length  
-        return max(dp[i] for i in range(len(nums)))
+        return max(dp)
 ```
 
 使用递推公式推导 ~~(其实一样)~~：
@@ -97,5 +97,5 @@ class Solution:
             max_length = 1  
             for j in range(0, i):  
                 dp[i] = max_length = max(dp[j] + 1, max_length) if nums[j] < nums[i] else max_length  
-        return max(dp[i] for i in range(len(nums)))
+        return max(dp)
 ```
