@@ -49,11 +49,12 @@ class Solution:
             if i == 0:
                 return 1
             max_length = 1
-            # 遍历0~i数, 若小则长度加1
+            # 遍历0~i数, 若递增则长度加1
             for j in range(0,i):
                 if nums[j] < nums[i]:
 	                # 当前最大长度 = 前1序列最大长度 + 1
                     i_length = f(j) + 1
+                    # 更新最大值
                     max_length = max(i_length, max_length)
             return max_length
         # 遍历从0~i的子序列(以i为尾) 取最大值返回
