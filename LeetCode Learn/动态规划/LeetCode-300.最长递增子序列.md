@@ -44,7 +44,7 @@ from functools import cache
 class Solution:  
     def lengthOfLIS(self, nums: list[int]) -> int:  
         @cache
-        # 第0~i个最长递增子序列的长度
+        # 以序列i为末尾 最长递增子序列的长度
         def f(i):
             if i == 0:
                 return 1
