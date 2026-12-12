@@ -43,16 +43,20 @@ class Solution:
 from functools import cache  
 class Solution:  
     def lengthOfLIS(self, nums: list[int]) -> int:  
-        @cache  
-        def f(i):  
-            if i == 0:  
-                return 1  
-            max_length = 1  
-            for j in range(0,i):  
-                if nums[j] < nums[i]:  
-                    i_length = f(j) + 1  
-                    max_length = max(i_length, max_length)  
-            return max_length  
+        @cache
+        # 第0~i个最长递增子序列的长度
+        def f(i):
+            if i == 0:
+                return 1
+            max_length = 1
+            # 遍历0~i数, 若小则长度加1
+            for j in range(0,i):
+                if nums[j] < nums[i]:
+	                # 当前最大长度 = 前1序列最大长度 + 1
+                    i_length = f(j) + 1
+                    max_length = max(i_length, max_length)
+            return max_length
+        # 遍历从0~i的子序列(以i为尾) 取最大值返回
         return max(f(i) for i in range(len(nums)))
 ```
 
@@ -75,14 +79,14 @@ class Solution:
         for i in range(1,n):  
             max_length = 1  
             for j in range(0,i):  
-                if nums[j] < nums[i]:  
+                if nums[j] < nums[i]:
                     i_length = dp[j] + 1  
                     max_length = max(i_length, max_length)  
                 dp[i] = max_length  
         return max(dp[i] for i in range(len(nums)))
 ```
 
-递推公式：
+使用递推公式推导 ~~(其实一样)~~：
 ```Python
 class Solution:  
     def lengthOfLIS(self, nums: list[int]) -> int:  
