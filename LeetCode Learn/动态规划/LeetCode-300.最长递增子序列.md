@@ -57,7 +57,7 @@ class Solution:
                     # 更新最大值
                     max_length = max(i_length, max_length)
             return max_length
-        # 遍历从0~i的子序列(以i为尾) 取最大值返回
+        # 遍历以i为尾的子序列 取最大值返回
         return max(f(i) for i in range(len(nums)))
 ```
 
