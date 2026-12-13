@@ -84,7 +84,7 @@ class Solution:
         n = len(nums)  
         if n == 1:  
             return 0  
-        count = 0  
+        count = 0
         # 创建队列, 存储下一层的节点  
         queue = deque()  
         queue.append(0)  
