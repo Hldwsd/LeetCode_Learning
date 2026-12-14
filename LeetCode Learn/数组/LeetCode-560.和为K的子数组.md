@@ -44,7 +44,7 @@ class Solution:
         for i in range(len(nums)):  
             preSum[i+1]=preSum[i]+nums[i]  
         # 创建 哈希表：value存 两个和出现的次数  
-        hash_table={}  
+        hash_table={}
         count=0  
         for sum1 in preSum:  
             # k=sum1-sum2  
@@ -73,4 +73,22 @@ class Solution:
 preSum=[0]*(len(nums)+1)  
 for index,num in enumerate(nums):  
     preSum[index+1]=preSum[index]+num
+```
+
+**优化**
+
+```Python
+class Solution:  
+    def subarraySum(self, nums: list[int], k: int) -> int:  
+        n = len(nums)  
+        pre_sum = [0]*(n+1)  
+        for i, num in enumerate(nums):  
+            pre_sum[i+1] = pre_sum[i] + num  
+        hash_table = {}  
+        res = 0  
+        for prefix in pre_sum:
+	        # 把if换成get, num 换成 prefix-k
+            res += hash_table.get(prefix - k, 0)  
+            hash_table[prefix] = hash_table.get(prefix, 0) + 1  
+        return res
 ```
