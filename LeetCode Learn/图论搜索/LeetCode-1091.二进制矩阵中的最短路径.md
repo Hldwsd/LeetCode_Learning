@@ -43,7 +43,22 @@ class Solution:
 
 # 代码
 ## 题解
-**深度优先搜索:**
+**广度优先搜索:**
+	**最短路径 -> BFS**
+BFS 模板
+```伪代码
+队列存 (i, j, dist)
+入队起点(若为1直接 -1)
+while 队列非空:
+    弹出 (i,j,d)
+    如果 (i,j) 是终点: return d
+    对 8 个方向:
+        越界 / 是1 / 已访问 → 跳过
+        标记已访问
+        入队 (ni, nj, d+1)
+return -1
+```
+
 ```Python
 from collections import deque  
 
