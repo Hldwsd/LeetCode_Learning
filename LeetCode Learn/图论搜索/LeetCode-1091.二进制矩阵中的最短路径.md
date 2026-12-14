@@ -61,36 +61,29 @@ return -1
 
 ```Python
 from collections import deque  
-
 class Solution:  
     def shortestPathBinaryMatrix(self, grid: list[list[int]]) -> int:  
-        rows = len(grid)  
-        columns = len(grid[0])  
-        direction = [(-1, 0), (1, 0), (0, -1), (0, 1), (1, 1), (-1, 1), (1, -1), (-1, -1)]  
-        queue = deque()  
-        length = 1  
-		
-		# 起点为 1 直接返回 -1
-        if grid[0][0] == 1:  
+        n = len(grid)  
+        if grid[0][0] == 1 or grid[-1][-1] == 1:  
             return -1  
-        queue.append([0, 0])  
-  
+        directions = [(0,1),(0,-1),(1,0),(-1,0),(1,1),(1,-1),(-1,-1),(-1,1)]  
+        res = 1  
+        queue = deque()  
+        queue.append((0,0))  
+        grid[0][0] = 1
         while queue:  
             for _ in range(len(queue)):  
-                cur_row, cur_column = queue.popleft()
-                # 已经走到终点 返回步骤
-                if cur_row == rows - 1 and cur_column == columns - 1:  
-                    return length  
-                for d_cur, d_column in direction:  
-                    next_row = cur_row + d_cur  
-                    next_column = cur_column + d_column  
-                    if next_column < 0 or next_column >= columns or next_row < 0 or next_row >= rows:  
-                        continue
-                    if grid[next_row][next_column] != 0:  
+                row, column = queue.popleft()  
+                if row == n - 1 and column == n - 1:  
+                    return res  
+                for dr in directions:  
+                    next_row = dr[0] + row  
+                    next_column = dr[1] + column  
+                    if next_row >= n or next_row < 0 or next_column >= n or next_column < 0 or grid[next_row][next_column] == 1:
                         continue  
                     grid[next_row][next_column] = 1  
-                    queue.append([next_row, next_column])  
-            length += 1
+                    queue.append((next_row, next_column))  
+            res += 1  
         # 遍历完 仍然没到终点 返回 -1
         return -1
 ```
