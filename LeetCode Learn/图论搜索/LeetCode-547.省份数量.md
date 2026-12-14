@@ -117,7 +117,7 @@ flowchart BT
 ```
 
 2. 合并 `union(a,b)` : 
-- **小挂大:** 把查找 `find()` 到 (小)头节点 挂在另一个 (大)头节点
+- 小挂大: 把查找 `find()` 到 (小)头节点 挂在另一个 (大)头节点
 ```mermaid
 flowchart BT
 	b[b] --> a[a]
