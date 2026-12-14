@@ -89,10 +89,59 @@ class Solution:
 ```
 
 ## 题解三
-**并查集:**
-	1. 查找
-	2. 合并
-	3. 计数器
+**并查集:** 对外提供三个方法
+	1. 查找 `find(a)`: 找出集合 `a` 的代表
+	2. 合并 `union(a,b)`: 把 `a` 所在集合所有元素 和 `b` 所在集合所有元素合并
+	3. 查同 `issameset(a,b)`: `a` 与 `b`是否在同一个集合
+
+并查集 初始 数据结构:
+```mermaid
+flowchart BT
+	a[a] --> a[a]
+	b[b] --> b[b]
+	c[c] --> c[c]
+	d[d] --> d[d]
+	e[e] --> e[e]
+```
+
+
+
+方法实现:
+1. 查找 `find(a)`: 顺着箭头往上找，遇到环(指向自己的箭头)停止
+```mermaid
+flowchart BT
+	b[b] --> a[a]
+	a[a] --> a[a]
+	d[d] --> c[c]
+	c[c] --> c[c]
+	e[e] --> d[d]
+```
+
+2. 合并 `union(a,b)` : 
+- 把查找 `find()` 到 (小)头节点 挂在另一个 (大)头节点
+```mermaid
+flowchart BT
+	b[b] --> a[a]
+	a[a] --> c[c]
+	d[d] --> c[c]
+	c[c] --> c[c]
+	e[e] --> d[d]
+```
+
+- 同时进行 扁平化
+```mermaid
+flowchart BT
+	b[b] --> c[c]
+	a[a] --> c[c]
+	d[d] --> c[c]
+	c[c] --> c[c]
+	e[e] --> c[c]
+```
+
+3. 查同 `issameset(a,b)` : 查找 `find()` 两个头节点是否相同
+
+
+
 ```Python
 # 定义 并查集 类
 class UnionFind():  

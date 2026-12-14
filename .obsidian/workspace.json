@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LeetCode Learn/图论搜索/LeetCode-1091.二进制矩阵中的最短路径.md",
+                "file": "LeetCode Learn/图论搜索/LeetCode-547.省份数量.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LeetCode-1091.二进制矩阵中的最短路径"
+              "title": "LeetCode-547.省份数量"
             }
           }
         ]
@@ -200,6 +200,12 @@
   },
   "active": "9727aeddb41494c0",
   "lastOpenFiles": [
+    "LeetCode Learn/贪心算法/LeetCode-435.无重叠区间.md",
+    "LeetCode Learn/贪心算法/LeetCode-45.跳跃游戏II.md",
+    "LeetCode Learn/图论搜索/LeetCode-547.省份数量.md",
+    "LeetCode Learn/贪心算法/LeetCode-55.跳跃游戏.md",
+    "LeetCode Learn/贪心算法/LeetCode-122.买卖股票的最佳时机II.md",
+    "LeetCode Learn/图论搜索/LeetCode-1091.二进制矩阵中的最短路径.md",
     "LeetCode Learn/数组/LeetCode-560.和为K的子数组.md",
     "LeetCode Learn/数组/LeetCode-4140.统计数位和相等且满足下标间距的数对.md",
     "LeetCode Learn/动态规划/LeetCode-4139.质数差的最长子序列I.md",
@@ -208,13 +214,9 @@
     "LeetCode Learn/动态规划/LeetCode-416.分割等和子集.md",
     "LeetCode Learn/动态规划/LeetCode-62.不同路径.md",
     "LeetCode Learn/动态规划/AcWing-2.01背包问题.md",
-    "LeetCode Learn/贪心算法/LeetCode-45.跳跃游戏II.md",
     "LeetCode Learn/二叉树/LeetCode-102.二叉树的层序遍历.md",
     "LeetCode Learn/数组/LeetCode-3.无重复字符的最长子串.md",
     "LeetCode Learn/动态规划/AcWing-3.完全背包问题.md",
-    "LeetCode Learn/贪心算法/LeetCode-435.无重叠区间.md",
-    "LeetCode Learn/贪心算法/LeetCode-122.买卖股票的最佳时机II.md",
-    "LeetCode Learn/贪心算法/LeetCode-55.跳跃游戏.md",
     "LeetCode Learn/数组/LeetCode-26.删除有序数组中的重复项.md",
     "LeetCode Learn/二叉树/LeetCode-236.二叉树的最近公共祖先.md",
     "LeetCode Learn/二叉树/LeetCode-145.二叉树的后序遍历.md",
@@ -224,8 +226,6 @@
     "LeetCode Learn/回溯/LeetCode-79.单词搜索.md",
     "LeetCode Learn/回溯/LeetCode-78.子集.md",
     "LeetCode Learn/回溯/LeetCode-77.组合.md",
-    "LeetCode Learn/栈/LeetCode-20.有效的括号.md",
-    "LeetCode Learn/链表/LeetCode-21.合并两个有序链表.md",
     "LeetCode Learn/贪心算法",
     "LeetCode-素材/未命名.css",
     "Learning/素材 1/Git.png",
