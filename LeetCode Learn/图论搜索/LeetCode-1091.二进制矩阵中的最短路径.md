@@ -71,7 +71,7 @@ class Solution:
         queue = deque()  
         queue.append((0,0))  
         grid[0][0] = 1
-        while queue:  
+        while queue:
             for _ in range(len(queue)):  
                 row, column = queue.popleft()  
                 if row == n - 1 and column == n - 1:  
