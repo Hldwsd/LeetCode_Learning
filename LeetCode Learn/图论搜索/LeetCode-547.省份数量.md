@@ -146,34 +146,35 @@ class UnionFind():
 	    # 定义: 指针节点(列表: 索引 代表该节点索引,值 代表该节点指向的节点)
         self.parent = list(range(n)) 
         # 计数器
-        self.count = n  
+        self.rank = n  
 	
 	# 查找
-    def find(self, cur):
-	    # 若当前为根节点,直接返回 根节点
-        if self.parent[cur] == cur:  
-            return cur  
-        root = self.find(self.parent[cur])
-        # 边查找,边把子节点指向根节点: 加快寻找速度
-        self.parent[cur] = root
-        return root
+	def find(self,x):  
+	    # 判断当前是否为根节点  
+	    if self.parent[x] != x:  
+		    # 边递归 边扁平化
+	        self.parent[x] = self.find(self.parent[x])  
+	        return self.parent[x]  
+	    else:  
+	        return x
 	
 	# 合并
-    def union(self, a, b):
-	    # 把两节点的 根节点 指向一方: 防止不是 根节点 造成的 连接错误
-        root_a = self.find(a)
-        root_b = self.find(b) 
-        if root_a == root_b:  
-            return
-        self.parent[root_a] = root_b
-        # 每次成功合并根节点——少了一种省会(少了一个类别)
-        self.count -= 1
+	def union(self,x,y):  
+	    # 把两节点的 根节点 指向一方: 防止不是 根节点 造成的 连接错误  
+	    x_root = self.find(x)  
+	    y_root = self.find(y)  
+	    if x_root == y_root:  
+	        return  
+	    self.parent[x_root] = y_root  
+	    # 每次成功合并根节点, 少一种省会(类别)  
+	    self.rank -= 1
   
 class Solution:
     def findCircleNum(self, isConnected: list[list[int]]) -> int:  
         n = len(isConnected)  
         uf = UnionFind(n)  
-        for i in range(n):  
+        for i in range(n):
+	        # 前i个已经遍历过, 直接剪枝
             for j in range(i + 1, n):
                 if isConnected[i][j] == 1:
                     uf.union(i, j)
