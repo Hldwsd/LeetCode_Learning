@@ -70,8 +70,8 @@ class Solution:
             head.next = node
             head = head.next
             # 1.防止输入链表本身为空; 2.防止最后给单独进位走一遍时报错
-            l1 = l1.next if l1 else None  
-            l2 = l2.next if l2 else None  
+            l1 = l1.next if l1 else None
+            l2 = l2.next if l2 else None
         return dummy.next
 ```
 
