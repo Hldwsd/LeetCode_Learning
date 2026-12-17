@@ -58,17 +58,21 @@ class Solution:
         head = dummy  
         # 进位
         cin = 0  
-        while l1 or l2 or cin:  
+        # 循环条件包含 cin：即使 l1、l2 都走完，若还有进位，也要再循环一次，把它写成新节点
+        while l1 or l2 or cin:
+	        # 1.防止两条链表长度不等; 2.为空时给0, 防止最后给单独进位走一遍时报错
             n1 = l1.val if l1 else 0  
             n2 = l2.val if l2 else 0  
             cur_sum = n1 + n2 + cin
+            # 创建新节点
             node = ListNode(cur_sum % 10)
             cin = cur_sum // 10
             head.next = node
             head = head.next
+            # 1.防止输入链表本身为空; 2.防止最后给单独进位走一遍时报错
             l1 = l1.next if l1 else None  
             l2 = l2.next if l2 else None  
         return dummy.next
 ```
 
-循环条件加上 `or cin`: 防止最后一轮需要进位，单独给进位走一遍
+循环条件包含 `cin`：即使 l1、l2 都走完，若还有进位，也要再循环一次，把它写成新节点
