@@ -38,18 +38,15 @@ class Solution:
 ```Python
 class Solution:  
     def search(self, nums: list[int], target: int) -> int:  
-        mid = 0  
-        start = 0  
-        end = len(nums)  
-        while start<end:  
-            mid = (start+end) // 2  
-            if target == nums[mid]:  
+        left, right = 0, len(nums) - 1  
+        while left <= right:  
+            mid = (left + right) // 2  
+            if nums[mid] == target:  
                 return mid  
-            elif target < nums[mid]:  
-                end = mid  
-            else:  
-	            # 从中间开始时索引要+1*
-                start = mid + 1  
+            elif nums[mid] < target:  
+                left = mid + 1  
+            elif nums[mid] > target:  
+                right = mid - 1  
         return -1
 ```
-**特别注意**：==start = mid + 1==
+**特别注意**：==从中间开始时索引要+1==
