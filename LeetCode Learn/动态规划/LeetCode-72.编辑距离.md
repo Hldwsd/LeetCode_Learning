@@ -48,6 +48,7 @@ class Solution:
 ## 题解
 ### 朴素递归:
 范围型定义：
+	从后往前进行比较，方便操作(例如：插入是往后插，只需要移动指针不用进行真实操作)
 ```Python
 from functools import cache  
 class Solution:  
