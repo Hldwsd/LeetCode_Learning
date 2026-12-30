@@ -72,7 +72,7 @@ class Solution:
             if hoding:
                 a = f(i-1, 0) - prices[i-1]   # 买
                 c = f(i-1, 1)                 # 保持
-                return(max(a, c))
+                return max(a, c)
             # 无
             else:
                 b = f(i-1, 1) + prices[i-1]   # 卖
