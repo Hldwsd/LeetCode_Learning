@@ -105,23 +105,16 @@ class Solution:
 ### 滚动数组:
 
 ```Python
-class Solution:
-    def maxProfit(self, prices: list[int]) -> int:
-        n = len(prices)
-        # 在0~i 天 股票状态为 hoding 时的最大利益
-        dp = [0]*2
-        dp[1] = -prices[0]
-        for i in range(1,n+1):
-            pre_dp = dp
-            # 有
-            a = pre_dp[0] - prices[i-1]   # 买
-            c = pre_dp[1]                 # 保持
-            dp[1] = max(a, c)
-            # 无
-            b = pre_dp[1] + prices[i-1]   # 卖
-            c = pre_dp[0]                 # 保持
-            dp[0] =  max(b, c)
-        return dp[0]
+class Solution:  
+    def maxProfit(self, prices: list[int]) -> int:  
+        n = len(prices)  
+        a, b = 0, -prices[0]  
+        pre_a, pre_b = a, b  
+        for i in range(1, n):  
+            a = max(pre_b + prices[i], pre_a)   # 无  
+            b = max(pre_a - prices[i], pre_b)   # 有  
+            pre_a, pre_b = a, b  
+        return a
 ```
 
 ## 题解二
